@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/Threeum-Cloud/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: General contact
+    url: https://mindyard.threeum.cloud/contact
+    about: Account, billing, or general questions for Threeum Cloud and MindYard.
