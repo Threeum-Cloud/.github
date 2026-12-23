@@ -10,10 +10,6 @@ Before opening an issue, search existing issues to avoid duplicates. Do not incl
 
 Do not use public issues for security reports. Follow [SECURITY.md](./SECURITY.md).
 
-## Private pre-release projects
-
-Repositories marked private or pre-release are not publicly supported. If you are a collaborator or design partner, use the agreed internal channel.
-
 ## General questions
 
 For account, billing, or general questions about MindYard, use [mindyard.threeum.cloud/contact](https://mindyard.threeum.cloud/contact).

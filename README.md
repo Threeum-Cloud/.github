@@ -11,5 +11,6 @@ health files for [Threeum Cloud](https://github.com/Threeum-Cloud).
 - [Issue templates](.github/ISSUE_TEMPLATE)
 - [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
 
-Public project repositories live in the
-[Threeum Cloud organization](https://github.com/orgs/Threeum-Cloud/repositories).
+Open source from MindYard, our applied AI division, starts at
+[Threeum-Cloud/mindyard](https://github.com/Threeum-Cloud/mindyard). Every public
+project is in the [Threeum Cloud organization](https://github.com/orgs/Threeum-Cloud/repositories).

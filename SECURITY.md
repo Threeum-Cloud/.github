@@ -2,7 +2,7 @@
 
 ## Scope
 
-This policy covers repositories in the [Threeum-Cloud](https://github.com/Threeum-Cloud) organization, both public and private.
+This policy covers repositories in the [Threeum-Cloud](https://github.com/Threeum-Cloud) organization.
 
 ## Reporting a vulnerability
 
